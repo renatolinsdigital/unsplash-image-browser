@@ -1,4 +1,3 @@
-import React from 'react';
 import SvgContainerProps from './SvgContainer.model';
 
 function SvgContainer({

@@ -1,4 +1,3 @@
-import React from 'react';
 import BoxStyled from '../BoxStyled/BoxStyled';
 import { TextInputProps } from './TextInput.model';
 import { ReactInputEvent } from '../../models';

@@ -1,4 +1,3 @@
-import React from 'react';
 import PhotoDetailsProps from './PhotoDetails.model';
 import BoxStyled from '../BoxStyled/BoxStyled';
 import TextStyled from '../TextStyled/TextStyled';

@@ -1,4 +1,3 @@
-import React from 'react';
 import SvgContainer from '../../components/SvgContainer/SvgContainer';
 import { IconProps } from '../../models';
 
